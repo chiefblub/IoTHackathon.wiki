@@ -1,5 +1,5 @@
 Willkommen im Wiki des IoT-Hackathon Projektes "Smart Doorbell".
-# Welcome to the IoT-Hackathon wiki!
+# Smart Doorbell with Amazon Dashbutton
 ## Ziele
 ## Inhalt
 1. [Technologie](https://github.com/chiefblub/IoTHackathon/wiki/Technologie)
