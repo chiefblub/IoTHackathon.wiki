@@ -1,3 +1,4 @@
+Willkommen im Wiki des IoT-Hackathon Projektes "Smart Doorbell".
 # Welcome to the IoT-Hackathon wiki!
 ## Ziele
 ## Inhalt
