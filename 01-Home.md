@@ -1,7 +1,7 @@
 Willkommen im Wiki des IoT-Hackathon Projektes "Smart Doorbell".
 # Smart Doorbell with Amazon Dashbutton
 
-![](https://camo.githubusercontent.com/2ca733c7bc912bb97b2d8462331e617cdd7c6554/687474703a2f2f692e696d6775722e636f6d2f505030434a33732e706e673f31)
+![](https://images-na.ssl-images-amazon.com/images/I/61vdFZP7OnL._SY355_.jpg)
 ## Projektziel
 Ziel dieses IoT - Hackathon Projekts war die Erstellung eines Use Cases für einen Amazon Dashbutton Hack, die Definition eines MVP und Implementierung des MVP. 
 
