@@ -7,7 +7,7 @@ Ziel dieses IoT - Hackathon Projekts war die Erstellung eines Use Cases für ein
 
 ## Inhalt
 1. [Home](https://github.com/chiefblub/IoTHackathon/wiki/01-Home)
-2. [Projektteam](https://github.com/chiefblub/IoTHackathon/wiki/01-Home)
+2. [Projektteam](https://github.com/chiefblub/IoTHackathon/wiki/02-Projektteam)
 3. [Service Design](https://github.com/chiefblub/IoTHackathon/wiki/03-Service-Design)
 4. [MVP](https://github.com/chiefblub/IoTHackathon/wiki/04-MVP)
 5. [Architecture](https://github.com/chiefblub/IoTHackathon/wiki/05-Architecture)
