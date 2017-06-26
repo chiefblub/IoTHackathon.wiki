@@ -4,8 +4,12 @@ Willkommen im Wiki des IoT-Hackathon Projektes "Smart Doorbell".
 Ziel dieses IoT - Hackathon Projekts war die Erstellung eines Use Cases für einen Amazon Dashbutton Hack, die Definition eines MVP und Implementierung des MVP. 
 
 ## Inhalt
-1. [Technologie](https://github.com/chiefblub/IoTHackathon/wiki/Technologie)
-   1. [Das Team](https://github.com/cdeck3r/SCM-DataProduct/wiki/Einleitung#das-team)
+1. [Home](https://github.com/chiefblub/IoTHackathon/wiki/01-Home)
+2. [Projektteam] (https://github.com/chiefblub/IoTHackathon/wiki/01-Home)
+3. [Service Design] (https://github.com/chiefblub/IoTHackathon/wiki/03-Service-Design)
+4. [MVP] (https://github.com/chiefblub/IoTHackathon/wiki/04-MVP)
+5. [Architecture] (https://github.com/chiefblub/IoTHackathon/wiki/05-Architecture)
+6. [IoT Methods] (https://github.com/chiefblub/IoTHackathon/wiki/06-IoT-Methods)
 
 
 
