@@ -1,4 +1,4 @@
-Zu Beginn des Hackathons stand die Frage, welchen Service mit Business Relevanz und nutzen für das HHZ durch einen Amazon Dash Button Hack unterstützt oder angeboten werden kann. 
+Zu Beginn des Hackathons stand die Frage, welcher Service mit Business Relevanz und Nutzen für das HHZ durch einen Amazon Dash Button Hack unterstützt oder angeboten werden kann. 
 
 Bei einem zu dem Thema durchgeführten Brainstorming kamen wir auf folgendes Real-World Problem:
 
