@@ -6,4 +6,6 @@ _Verschlossene Türen am HHZ und keine vorhandene Klingel um evtl. anwesenden Mi
 
 ![Problem](https://github.com/chiefblub/IoTHackathon/blob/master/problem_door_closed.png)
 
+Bsp.: Studenten kommen zum HHZ, Türe verschlossen, Studenten unglücklich.
+
 
