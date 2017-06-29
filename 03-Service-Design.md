@@ -1,6 +1,6 @@
 Zu Beginn des Hackathons stand die Frage, welcher Service mit Business Relevanz und Nutzen für das HHZ durch einen Amazon Dash Button Hack unterstützt oder angeboten werden kann. 
 
-##Problem
+## Problem
 
 Bei einem zu dem Thema durchgeführten Brainstorming kamen wir auf folgendes Real-World Problem:
 
@@ -9,9 +9,9 @@ _Verschlossene Türen am HHZ und keine vorhandene Klingel um evtl. anwesenden Mi
 
 Problem Bsp.: Studenten kommen zum HHZ, Türe verschlossen, Studenten unglücklich.
 
-##Lösungsansatz
+## Lösungsansatz
 Zur Lösung dieses Problems durch einen Amazon Dash Button Hack 
 
 
-##Lösung
+## Lösung
 
