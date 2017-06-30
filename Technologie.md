@@ -1,1 +1,0 @@
-# Verwendete Technologie
