@@ -30,3 +30,5 @@ Der Dash Button wird als "Wireless" Klingel an eine Türe angebracht, bei versch
 
 Bsp.: Studenten kommen zum HHZ, die Türe ist verschlossen. Sie drücken den Klingelknopf neben der Türe. Ein Mitarbeiter vor Ort bekommt eine Notifikation auf das Smartphone, dass die Klingel gedrückt wurde und zudem noch eine Info an welcher Türe geklingelt wurde und kann die Türe öffnen. Studenten kommen in das HHZ Gebäude und sind glücklich.
 
+Vorteile der "smart Doorbell" gegenüber einer herkömmlichen Klingel:
+
