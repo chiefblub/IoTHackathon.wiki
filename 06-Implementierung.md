@@ -24,4 +24,6 @@
 
 **Schritt 4: Code schreiben und ausführen**
 
+1. Datei "dash.py": 
+2. Datei "send_mail.py": 
 
