@@ -28,7 +28,7 @@ Ein Amazon Dash Button Hack ermöglicht in Verbindung mit einem Raspberry PI (al
 Der Dash Button wird als "Wireless" Klingel an eine Türe angebracht, bei verschlossener Türe kann dieser gedrückt werden, der Server erfasst das Signal und versendet eine Notifikation an einen zuständigen Mitarbeiter, welcher dann die Türe öffnen kann.
 ![](https://github.com/chiefblub/IoTHackathon/blob/master/no_more_closed_doors.png)
 
-Bsp.: Studenten kommen zum HHZ, die Türe ist verschlossen. Sie drücken den Klingelknopf neben der Türe. Ein Mitarbeiter vor Ort bekommt eine Notifikation auf das Smartphone, dass die Klingel gedrückt wurde und zudem noch eine Info an welcher Türe geklingelt wurde und kann die Türe öffnen. Studenten kommen in das HHZ Gebäude und sind glücklich.
+**Bsp.:** Studenten kommen zum HHZ, die Türe ist verschlossen. Sie drücken den Klingelknopf neben der Türe. Ein Mitarbeiter vor Ort bekommt eine Notifikation auf das Smartphone, dass die Klingel gedrückt wurde und zudem noch eine Info an welcher Türe geklingelt wurde und kann die Türe öffnen. Studenten kommen in das HHZ Gebäude und sind glücklich.
 
 **Vorteile der "smart Doorbell" gegenüber einer herkömmlichen Klingel:**
 * Kann ohne weitere Umbauten an einer Türe angebracht werden, da sie keine Verkabelung benötigt.
