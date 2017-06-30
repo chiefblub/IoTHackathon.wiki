@@ -15,6 +15,7 @@ _Verschlossene Türen am HHZ und keine vorhandene Klingel um evtl. anwesenden Mi
 
 ## Lösungsansatz
 Zur Lösung dieses Problems durch einen Amazon Dash Button Hack 
+![](https://github.com/chiefblub/IoTHackathon/blob/master/Value%20Proposition%20smart%20Doorbell.png)
 
 
 ## Lösung
