@@ -1,6 +1,6 @@
 Zu Beginn des Hackathons stand die Frage, welcher Service mit Business Relevanz und Nutzen für das HHZ durch einen Amazon Dash Button Hack unterstützt oder angeboten werden kann. 
 
-## Problem
+## Problem: Door is closed
 
 Bei einem zu dem Thema durchgeführten Brainstorming, kamen wir auf folgendes Real-World Problem:
 
@@ -19,5 +19,7 @@ Zur Lösung dieses Problems durch einen Amazon Dash Button Hack wurde folgendes 
 ![](https://github.com/chiefblub/IoTHackathon/blob/master/Value%20Proposition%20smart%20Doorbell.png)
 
 
-## Lösung
+## Lösung: No more closed doors
 
+
+![](https://github.com/chiefblub/IoTHackathon/blob/master/no_more_closed_doors.png)
