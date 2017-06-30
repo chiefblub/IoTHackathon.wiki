@@ -34,3 +34,4 @@ Die Funktion `sniff()` horcht das Netzwerk und reagiert beim Signal „udp“, d
 
 2. Datei "send_mail.py": 
 
+In dieser Datei sind alle Mail Server Einstellungen hinterlegt. 
