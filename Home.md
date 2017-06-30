@@ -7,7 +7,7 @@ Willkommen im Wiki des IoT-Hackathon Projektes "Smart Doorbell".
 ## Projektziel
 Ziel dieses 2 Tage andauernden IoT - Hackathon Projekts war die Erstellung eines Use Cases für einen Amazon Dash Button Hack, die Definition eines MVP und Implementierung des MVP und Livedemo der erstellten Implementierung.
 
-Abschlusspräsentation
+Abschlusspräsentation: [Download](https://github.com/chiefblub/IoTHackathon/raw/master/IoT_Hackathon_smart_doorbell.pptx)
 
 ## Inhalt
 1. [Home](https://github.com/chiefblub/IoTHackathon/wiki/Home)
