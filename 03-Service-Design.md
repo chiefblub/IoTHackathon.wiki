@@ -33,7 +33,9 @@ Der Dash Button wird als "Wireless" Klingel an eine Türe angebracht, bei versch
 ## Vorteile der "smart Doorbell" gegenüber einer herkömmlichen Klingel:
 * Kann ohne weitere Umbauten an einer Türe angebracht werden, da sie keine Verkabelung benötigt.
 * Es gibt keinen "lauten" Klingelton, welcher zum Bsp. am HHZ die Vorlesungen oder andere Aktivitäten stören würde.
-* Nur vorher festgelegte Personen bekommen eine Notifakation auf Ihren E-Mail Account oder direkt auf Ihr Smartphone.
-* Viele weitere Funktionen können mit dem Drücken der smarten Klingel verknüpft werden.
+* Nur vorher festgelegte Personen bekommen eine Notifikation auf Ihren E-Mail Account oder direkt auf Ihr Smartphone.
+* Es können auch größere Gebäude und Areale damit abgedeckt werden, da die Notifikation auf dem Smartphone unabhängig vom Standort empfangen werden kann. 
+* Viele weitere Funktionen können mit dem Drücken der smarten Klingel verknüpft werden, wie z.B. eine Kamera, welche beim Drücken der Klingel zusätzlich zur Notifikation noch ein Bild mitschickt.
+
 
 
