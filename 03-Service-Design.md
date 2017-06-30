@@ -33,6 +33,7 @@ Bsp.: Studenten kommen zum HHZ, die Türe ist verschlossen. Sie drücken den Kli
 **Vorteile der "smart Doorbell" gegenüber einer herkömmlichen Klingel:**
 * Kann ohne weitere Umbauten an einer Türe angebracht werden, da sie keine Verkabelung benötigt.
 * Es gibt keinen "lauten" Klingelton, welcher zum Bsp. am HHZ die Vorlesungen oder andere Aktivitäten stören würde.
-* Nur vorher festgelegte Personen bekommen eine Notifakation auf Ihren E-Mail Account oder direkt auf Ihr Smartphone
+* Nur vorher festgelegte Personen bekommen eine Notifakation auf Ihren E-Mail Account oder direkt auf Ihr Smartphone.
+* Viele weitere Funktionen können mit dem Drücken der smarten Klingel verknüpft werden.
 
 
