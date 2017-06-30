@@ -21,5 +21,6 @@ Zur Lösung dieses Problems durch einen Amazon Dash Button Hack wurde folgendes 
 
 ## Lösung: No more closed doors
 
+Ein Amazon Dash Button Hack ermöglicht in Verbindung mit einem Raspberry PI (als Server), den Dash Button als Wireless Klingel einzusetzen. Das Signal des Dash Buttons wird erfasst und kann als Auslöser für weitere Funktionen dienen.   
 
 ![](https://github.com/chiefblub/IoTHackathon/blob/master/no_more_closed_doors.png)
