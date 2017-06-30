@@ -28,3 +28,5 @@ Daraus ergibt sich folgendes Service Design:
 Der Dash Button wird als "Wireless" Klingel an eine Türe angebracht, bei verschlossener Türe kann dieser gedrückt werden, der Server erfasst das Signal und versendet eine Notifikation an einen zuständigen Mitarbeiter, welcher dann die Türe öffnen kann.
 ![](https://github.com/chiefblub/IoTHackathon/blob/master/no_more_closed_doors.png)
 
+Bsp.: Studenten kommen zum HHZ, die Türe ist verschlossen. Sie drücken den Klingelknopf neben der Türe. Ein Mitarbeiter vor Ort bekommt eine Notifikation auf das Smartphone, dass die Klingel gedrückt wurde und zudem noch an welcher Türe und kann die Türe öffnen. Studenten kommen in das HHZ Gebäude und sind glücklich.
+
