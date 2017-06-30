@@ -17,10 +17,10 @@
 **Schritt 3: Module für Python installieren**
 
 1. Scapy installieren um Netzwerk Sniffer nutzen zu können: 
-sudo apt install python-scapy tcpdump
+`sudo apt install python-scapy tcpdump`
 
 2. Request installieren um HTTP Aufrufe tätigen zu können: 
-sudo apt install python-requests
+`sudo apt install python-requests`
 
 **Schritt 4: Code schreiben und ausführen**
 
