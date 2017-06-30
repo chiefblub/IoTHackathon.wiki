@@ -22,7 +22,11 @@
 2. Request installieren um HTTP Aufrufe tätigen zu können: 
 `sudo apt install python-requests`
 
-**Schritt 4: Code schreiben und ausführen**
+**Schritt 4: MAC-Adresse des Dash Buttons herausfinden**
+
+Im Log des Routers werden alle Geräte die sich im Netz befinden angezeigt. Da in unserem Fall wenige Geräte mit dem Netzwerk verbunden waren, haben wir die MAC-Adressen der Dash Buttons schnell herausbekommen.  
+
+**Schritt 5: Code schreiben und ausführen**
 
 1. Datei "dash.py": 
 2. Datei "send_mail.py": 
