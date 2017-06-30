@@ -4,7 +4,7 @@ Zu Beginn des Hackathons stand die Frage, welcher Service mit Business Relevanz 
 
 Bei einem zu dem Thema durchgeführten Brainstorming, kamen wir auf folgendes Real-World Problem:
 
-_Verschlossene Türen am HHZ und keine vorhandene Klingel um evtl. anwesenden Mitarbeitern im HHZ mit zu teilen, das die Türe geöffnet werden soll._
+_Verschlossene Türen am HHZ und keine vorhandene Klingel um evtl. anwesenden Mitarbeitern im HHZ mitzuteilen, das die Türe geöffnet werden soll._
 
 
 ![Problem](https://github.com/chiefblub/IoTHackathon/blob/master/problem_door_closed.png)
