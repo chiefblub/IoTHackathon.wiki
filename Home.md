@@ -16,3 +16,4 @@ Abschlusspräsentation: [Download](https://github.com/chiefblub/IoTHackathon/raw
 4. [MVP](https://github.com/chiefblub/IoTHackathon/wiki/04-MVP)
 5. [Architecture](https://github.com/chiefblub/IoTHackathon/wiki/05-Architecture)
 6. [Implementierung](https://github.com/chiefblub/IoTHackathon/wiki/06-Implementierung)
+7. [IoT Methoden](https://github.com/chiefblub/IoTHackathon/wiki/07-IoT-Methods)
