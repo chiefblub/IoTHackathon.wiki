@@ -1,3 +1,5 @@
+![](https://github.com/chiefblub/IoTHackathon/blob/master/teamwork.jpg)
+
 Das Projektteam bestand aus folgenden Teilnehmern:
 
 * Sanja Zivkovic
