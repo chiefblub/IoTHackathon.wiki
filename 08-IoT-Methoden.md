@@ -1,5 +1,3 @@
-# IoT Methoden
-
 ## Living Lab
 Mit der Vision das HHZ zu einem Living Lab zu machen in der sich Applikationen kontinuierlich weiterentwickeln, wurde die Living Lab Entwicklungsmethode verwendet. 
 
