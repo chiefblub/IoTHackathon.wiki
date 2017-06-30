@@ -30,7 +30,7 @@ Im Log des Routers werden alle Geräte die sich im Netz befinden angezeigt. Da i
 
 1. Datei "dash.py": 
 
-Die Funktion sniff horcht das Netzwerk und reagiert beim Signal „udp“, der von den zwei zuvor im Code eingegebenen MAC-Adressen (zwei Dash Buttons) kommt. Die MAC-Adressen sind zur Differenzierung in zwei verschiedenen Variablen abgespeichert: `button_pressed_dash1` und `button_pressed_dash2`. Je nachdem welcher Button gedrückt wird, wird entweder die Funktion `button_pressed_dash1()` oder `button_pressed_dash2()` aufgerufen. 
+Die Funktion sniff horcht das Netzwerk und reagiert beim Signal „udp“, der von den zwei zuvor im Code eingegebenen MAC-Adressen (zwei Dash Buttons) kommt. Die MAC-Adressen sind zur Differenzierung in zwei verschiedenen Variablen abgespeichert: `button_pressed_dash1` und `button_pressed_dash2`. Je nachdem welcher Button gedrückt wird, wird entweder die Funktion `button_pressed_dash1()` oder `button_pressed_dash2()` aufgerufen. Die Funktion `button_pressed_dash1()` ruft die Funktion `send_mail()` auf und versendet eine Email an die in den Parametern übergebene Adresse. Die Funktion `button_pressed_dash2()` 
 
 2. Datei "send_mail.py": 
 
